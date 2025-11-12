@@ -1,0 +1,9 @@
+{
+    "12345": {
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "isbn": "12345",
+        "genre": "Fiction",
+        "quantity": 10
+    }
+}
